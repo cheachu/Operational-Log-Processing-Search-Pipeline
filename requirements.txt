@@ -1,0 +1,21 @@
+# Data Manipulation & Generation
+pandas==2.2.2
+numpy==1.26.4
+faker==33.1.0
+
+# Vector Search & Embeddings
+faiss-cpu==1.8.0
+sentence-transformers==2.7.0
+torch==2.3.0
+
+# Storage & Indexing
+elasticsearch==8.13.0
+
+# API & Serving Layer
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.31.0
